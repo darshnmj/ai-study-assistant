@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Python virtual environments
+backend/env/
+backend/venv/
+**/__pycache__/
+*.py[cod]
+
+# Local database
+*.sqlite3
+db.sqlite3
+
+# User-uploaded files and generated static files
+backend/media/
+backend/staticfiles/
+
+# React dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
